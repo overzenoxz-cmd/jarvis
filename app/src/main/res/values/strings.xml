@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jarvis</string>
+    <string name="status_on">Aktif — ucapkan \"Jarvis\"</string>
+    <string name="status_off">Nonaktif</string>
+    <string name="start_jarvis">Aktifkan Jarvis</string>
+    <string name="stop_jarvis">Matikan Jarvis</string>
+    <string name="add_app">Tambah Aplikasi</string>
+    <string name="settings">Pengaturan</string>
+    <string name="apps_header">Aplikasi yang bisa dikontrol (ketuk untuk kunci / hapus)</string>
+    <string name="pick_app">Pilih aplikasi</string>
+    <string name="protect">Kunci (butuh verifikasi)</string>
+    <string name="unprotect">Buka kunci</string>
+    <string name="delete">Hapus</string>
+    <string name="set_password_first">Atur password dulu di Pengaturan.</string>
+    <string name="access_key_needed">Isi AccessKey Picovoice di Pengaturan dulu.</string>
+    <string name="overlay_needed">Izinkan \"tampil di atas aplikasi lain\", lalu aktifkan lagi.</string>
+    <string name="perm_needed">Izin mikrofon diperlukan.</string>
+    <string name="verify_title">Verifikasi identitas</string>
+    <string name="use_password">Pakai password</string>
+    <string name="wrong_password">Password salah</string>
+    <string name="settings_saved">Pengaturan disimpan.</string>
+    <string name="password_short">Password minimal 6 karakter.</string>
+    <string name="password_mismatch">Konfirmasi password tidak sama.</string>
+    <string name="old_password_wrong">Password lama salah.</string>
+    <string name="accessibility_desc">Dipakai Jarvis untuk perintah \"tutup aplikasi\" (kembali ke beranda).</string>
+</resources>
